@@ -2,4 +2,4 @@
 
 Download `launcher.exe` from the latest release and start it.
 
-Current version: v0.9.1-alpha
+Current version: v0.9.2-alpha
